@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registration Form</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet"
+    href="https://fonts.googleapis.com/icon?family=Material+Icons">
+</head>
+
+<body>
+
+    <div class="all">
+
+        <div class="first">
+            <h3>We Value Your Privacy</h3>
+
+            <p>
+                We use cookies to enhance your browsing experiences,
+                serve personalized ads or content, and analyse our traffic.
+                By clicking "Accept All", you consent to our use of cookies.
+            </p>
+        </div>
+
+        <div class="second">
+            <button type="button" class="customize">Customise</button>
+
+            <button type="button" class="reject">Reject All</button>
+
+            <button type="button" class="accept">Accept All</button>
+        </div>
+
+    </div>
+
+    <button type="button" class="cookie-icon" id="cookieIcon"
+            aria-label="Open cookie preferences">
+        <i class="fa-solid fa-cookie-bite"></i>
+    </button>
+
+
+    <form class="form" id="registerForm">
+
+        <h2>Create Account</h2>
+
+        <div class="input">
+
+            <label for="fullName">Full Name</label>
+
+            <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="Enter your full name"
+                required
+            >
+
+
+            <label for="email">Email</label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+            >
+
+
+            <label for="password">Password</label>
+
+            <div class="password-field">
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="button"
+                        class="visibility-toggle"
+                        data-target="password"
+                        aria-label="Show password">
+
+                    <span class="material-icons">visibility</span>
+
+                </button>
+
+            </div>
+
+
+            <label for="confirmPassword">Confirm Password</label>
+
+            <div class="password-field">
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    name="confirmPassword"
+                    placeholder="Confirm your password"
+                    required
+                >
+
+                <button type="button"
+                        class="visibility-toggle"
+                        data-target="confirmPassword"
+                        aria-label="Show confirm password">
+
+                    <span class="material-icons">visibility</span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <p id="message" class="message" aria-live="polite"></p>
+
+
+        <button type="submit" class="submit">Register</button>
+
+    </form>
+    <br>
+
+    <button onclick="ShowMessage()" class="Pract">Show Message</button>
+    <p id="show" class="dis"></p> <br><br>
+
+    <button onclick="StartCounter()" class="Pract">Start Counter</button>
+    <p id="counter">(_)</p> <br><br>
+
+    <button onclick="StopInterval()" class="Pract">Stop Interval</button>
+    <p id="stop"></p> <br><br>
+
+    <button onclick="OpenClock()" class="Pract">Open Clock</button>
+    <p id="clock" class="dis"></p> <br><br>
+    
+
+    <div class="stopwatch">
+
+        <h1 id="timer">0.00</h1>
+
+        <button class="start" id="startButton" onclick="startTimer()">
+            ▶
+        </button>
+
+        <div class="controls" id="controls">
+
+            <button class="control" id="pauseButton" onclick="pauseTimer()">
+                Ⅱ
+            </button>
+
+            <button class="control" onclick="resetTimer()">
+                ↻
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="Index.js"></script>
+
+</body>
+</html>
